@@ -12,6 +12,7 @@ yfinance==1.7.0
 # Data handling
 pandas>=2.2,<3.0
 numpy>=1.26,<3.0
+nest_asyncio
 
 # Charts + PDF reports (matplotlib.backends.backend_pdf.PdfPages is part of matplotlib itself —
 # no separate PDF library like reportlab/weasyprint is used or required)
